@@ -1,0 +1,36 @@
+name: "Check my Audi / Sprawdź moje Audi"
+description: "Before buying a screen / Zanim kupisz ekran"
+title: "[Fit] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public.** English or Polish. No VIN, serial numbers, contact details, photos or logs.
+        **Zgłoszenie publiczne.** Bez VIN, numerów seryjnych, kontaktu, zdjęć i logów.
+  - type: input
+    id: car
+    attributes:
+      label: "Model, year, steering side / Model, rocznik, strona kierownicy"
+      placeholder: "A4 allroad, 2017, LHD"
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: "MMI software version and MU / Wersja MMI i MU"
+      placeholder: "MHI2Q_ER_AUG22_P5092, 1329"
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: "Current display and planned screen part number if known / Obecny ekran i numer planowanego, jeśli znasz"
+  - type: input
+    id: phone
+    attributes:
+      label: "What works today? / Co działa teraz?"
+      placeholder: "CarPlay, Android Auto, both / oba, unknown / nie wiem"
+  - type: input
+    id: changes
+    attributes:
+      label: "Previous MMI modifications or region changes / Dotychczasowe modyfikacje MMI lub zmiana regionu"
