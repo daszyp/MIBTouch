@@ -45,7 +45,11 @@ Sam rocznik nie wystarczy. Tak wygląda konfiguracja auta z nagrań.
 
 Zostawiasz swoją jednostkę MMI. Potrzebujesz ekranu dotykowego oraz pasujących mocowań i listew. Fabryczny ekran 8,3″ nie wykrywa dotyku. MIBTouch nie aktywuje CarPlay ani Android Auto w aucie, które ich nie ma.
 
-Masz inny soft, kierownicę po prawej, A5 albo Q5? Takie konfiguracje zbieram osobno.
+**Wymagany soft: `MHI2Q_ER_AUG22_P5092` (MU 1329).** Na razie obsługiwana jest wyłącznie ta wersja oprogramowania i MU. Być może w przyszłości pojawi się wsparcie innych wersji. Pierwsza tura skupia się na przedliftowym A4 B9 z kierownicą po lewej. A5, Q5 i auta z kierownicą po prawej nie są potwierdzone w tej turze.
+
+Do tej konfiguracji szukaj oryginalnego ekranu Alpine **8W1 919 620** (mój jest bez litery, H42 / SW 0130). Wersje A lub D sprawdź przed zakupem; D to inny, niepotwierdzony sprzęt. Na razie odpuść Innolux, 80A i 8W2. Mocowanie: `8W1 857 735`; listwy mat: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
+
+Przed zakupem części podeślij zdjęcie informacji o wersji MMI. Napisz, jakie masz mody CarPlay / Android Auto, w jakiej wersji i czy działają po kablu lub bezprzewodowo. [Formularz zgodności](https://daszyp.github.io/MIBTouch/?lang=pl#fit) sprawdza wymaganą wersję oprogramowania i przygotowuje e-mail. Pełną zgodność sprawdzam osobiście.
 
 Testy instalatora trwają. W repozytorium znajdziesz prezentację projektu, bez plików do wgrania do MMI.
 
