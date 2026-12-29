@@ -1,5 +1,7 @@
 **[Zobacz MIBTouch w akcji ↗](https://daszyp.github.io/MIBTouch/?lang=pl)**　 ·　 [English](README.md)
 
+[Napisz do mnie · daszyp@icloud.com](mailto:daszyp@icloud.com)　 ·　 [☕ Postaw mi kawę](https://buycoffee.to/dawid_sz)
+
 # Keep the dial. Touch the map.
 
 Z poliftu wziąłem to, czego brakowało mi w moim Audi A4 B9. **Oryginalny ekran 10,1″ z dotykiem w Apple CarPlay i Android Auto.** Zostawiłem to, co lubię najbardziej. Pokrętło, przyciski i fabryczne MMI.
@@ -34,7 +36,7 @@ Sam rocznik nie wystarczy. Tak wygląda konfiguracja auta z nagrań.
 | Auto | Audi A4 allroad B9, 2017, kierownica po lewej |
 | Fabryczne wyposażenie | Ekran 8,3″, MMI Navigation plus, Audi smartphone interface |
 | Wersja MMI | `MHI2Q_ER_AUG22_P5092` · MU 1329 |
-| Nowy ekran | Oryginalny wyświetlacz Audi 10,1″ Alpine · `8W1 919 620` |
+| Nowy ekran | OEM Audi 10,1″ |
 
 Zostawiasz swoją jednostkę MMI. Potrzebujesz ekranu dotykowego oraz pasujących mocowań i listew. Fabryczny ekran 8,3″ nie wykrywa dotyku. MIBTouch nie aktywuje CarPlay ani Android Auto w aucie, które ich nie ma.
 

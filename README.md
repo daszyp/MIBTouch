@@ -1,5 +1,7 @@
 **[See MIBTouch in action ↗](https://daszyp.github.io/MIBTouch/)**　 ·　 [Polski](README.pl.md)
 
+[Contact Dawid · daszyp@icloud.com](mailto:daszyp@icloud.com)　 ·　 [☕ Buy me a coffee](https://buycoffee.to/dawid_sz)
+
 # Keep the dial. Touch the map.
 
 What if Audi had kept the dial when it added the touchscreen?
@@ -38,7 +40,7 @@ A model year alone won’t tell you. Here’s the car in the videos.
 | Car | 2017 Audi A4 allroad B9, left-hand drive |
 | Original equipment | 8.3″ display, MMI Navigation plus, factory smartphone interface |
 | MMI software | `MHI2Q_ER_AUG22_P5092` · MU 1329 |
-| Replacement display | Genuine Audi 10.1″ Alpine · `8W1 919 620` |
+| Replacement display | OEM Audi 10.1″ |
 
 You keep your existing MMI head unit. You’ll need the touchscreen and matching mounting and trim parts. The original 8.3″ screen can’t detect touch. MIBTouch doesn’t activate CarPlay or Android Auto in a car that lacks them.
 

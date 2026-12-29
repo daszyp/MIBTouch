@@ -6,3 +6,4 @@
 @media(max-width:480px){.fields{grid-template-columns:1fr;gap:6px}.fields label{margin-top:5px}.fields input,.fields select{min-height:46px}.tabs{flex-wrap:wrap}form .cta{text-align:center;width:100%}#copy{width:100%}#email{margin-right:0}footer{gap:15px}}
 
 #fit{gap:4%;grid-template-columns:40fr 60fr}#fit p{overflow-wrap:anywhere}#fit h2{font-size:clamp(34px,3.8vw,56px)}#result{margin-top:22px;overflow-wrap:anywhere}textarea{resize:vertical}#email{display:inline-block}#fit form{padding:clamp(16px,2.4vw,36px)}@media(max-width:980px){#fit{grid-template-columns:100%;gap:24px}}@media(max-width:360px){nav{gap:6px}.mini{padding:7px}.brand{gap:5px}.brand i{display:none}}
+#contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.mail{font-weight:600;color:var(--r)}.mail:hover{text-decoration:underline}#contact .mini{display:inline-block}@media(max-width:850px){#contact{grid-template-columns:1fr}#contact p{margin-top:0}}
