@@ -8,7 +8,9 @@ Z poliftu wziąłem to, czego brakowało mi w moim Audi A4 B9. **Oryginalny ekra
 
 [Sprawdź, czy pasuje do Twojego Audi](https://daszyp.github.io/MIBTouch/?lang=pl#fit)　 ·　 [Zobacz oba systemy](#za-kierownicą)
 
-> W aucie z filmów mam dodatek LuKi do CarPlay. Na jednostce z fabrycznym CarPlay bez tego dodatku nie potwierdziłem jeszcze działania dotyku.
+> W aucie z filmów mam też mod odblokowujący CarPlay na Virtual Cockpit. Zgodność Twojego zestawu sprawdzam przed instalacją.
+
+> ⚠️ **Ważne ograniczenie: mody i ich aktualizacje.** Masz albo chcesz wgrać mod odblokowujący CarPlay lub Android Auto na Virtual Cockpit? Przed instalacją napisz, jaki i w jakiej wersji. Nie każdy mod i nie każda wersja są obsługiwane. Przed wgraniem lub aktualizacją takiego moda odinstaluj dotyk MIBTouch. Nowsza wersja moda może wyłączyć dotyk i wymagać aktualizacji MIBTouch.
 
 ![Powiększanie i przesuwanie mapy w CarPlay w Audi A4 B9](media/map.webp)
 
@@ -38,7 +40,7 @@ Sam rocznik nie wystarczy. Tak wygląda konfiguracja auta z nagrań.
 | Auto | Audi A4 allroad B9, 2017, kierownica po lewej |
 | Fabryczne wyposażenie | Ekran 8,3″, MMI Navigation plus, Audi smartphone interface |
 | Wersja MMI | `MHI2Q_ER_AUG22_P5092` · MU 1329 |
-| CarPlay | LuKa |
+| CarPlay | Z modem odblokowującym go na Virtual Cockpit |
 | Nowy ekran | OEM Audi 10,1″ |
 
 Zostawiasz swoją jednostkę MMI. Potrzebujesz ekranu dotykowego oraz pasujących mocowań i listew. Fabryczny ekran 8,3″ nie wykrywa dotyku. MIBTouch nie aktywuje CarPlay ani Android Auto w aucie, które ich nie ma.

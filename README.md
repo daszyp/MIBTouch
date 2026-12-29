@@ -10,7 +10,9 @@ MIBTouch brings the **genuine Audi 10.1″ facelift touchscreen** to the pre-fac
 
 [Check your Audi](https://daszyp.github.io/MIBTouch/#fit)　 ·　 [See both systems in action](#behind-the-wheel)
 
-> The car in the videos runs LuKa’s CarPlay add-on. I haven’t yet verified touch on a head unit with unmodified factory CarPlay.
+> The car in the videos also runs a mod that unlocks CarPlay on the Virtual Cockpit. I check your setup for compatibility before any installation.
+
+> ⚠️ **Important limitation: mods and their updates.** Do you have, or plan to install, a mod that unlocks CarPlay or Android Auto on the Virtual Cockpit? Tell me which one and which version before installation. Not every mod or version is supported. Uninstall MIBTouch touch before installing or updating such a mod. A newer mod version can disable touch and may require a MIBTouch update.
 
 ![Two fingers zooming out on a CarPlay map in a pre-facelift Audi A4 B9](media/map.webp)
 
@@ -42,7 +44,7 @@ A model year alone won’t tell you. Here’s the car in the videos.
 | Car | 2017 Audi A4 allroad B9, left-hand drive |
 | Original equipment | 8.3″ display, MMI Navigation plus, factory smartphone interface |
 | MMI software | `MHI2Q_ER_AUG22_P5092` · MU 1329 |
-| CarPlay | LuKa’s CarPlay add-on |
+| CarPlay | With a mod that unlocks it on the Virtual Cockpit |
 | Replacement display | OEM Audi 10.1″ |
 
 You keep your existing MMI head unit. You’ll need the touchscreen and matching mounting and trim parts. The original 8.3″ screen can’t detect touch. MIBTouch doesn’t activate CarPlay or Android Auto in a car that lacks them.
