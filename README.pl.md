@@ -2,7 +2,7 @@
 
 # Keep the dial. Touch the map.
 
-**[Zobacz stronę projektu i sprawdź swoje Audi ↗](https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/)**
+**[Więcej o projekcie ↗](https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/)**
 
 Z poliftu wziąłem to, czego brakowało mi w moim Audi A4 B9. **Oryginalny ekran 10,1″ z dotykiem w Apple CarPlay i Android Auto.** Zostawiłem to, co lubię najbardziej. Pokrętło, przyciski i fabryczne MMI.
 
@@ -29,7 +29,7 @@ Właśnie dlatego przez kilka miesięcy pracowałem nad MIBTouch. Chciałem móc
 
 ## Czy to zadziała u mnie?
 
-**Sprawdź, zanim kupisz ekran.** Sam rocznik nie wystarczy. Tak wygląda konfiguracja auta z nagrań.
+Sam rocznik nie wystarczy. Tak wygląda konfiguracja auta z nagrań.
 
 | | Sprawdzona konfiguracja |
 |:--|:--|
@@ -40,14 +40,8 @@ Właśnie dlatego przez kilka miesięcy pracowałem nad MIBTouch. Chciałem móc
 
 Zostawiasz swoją jednostkę MMI. Potrzebujesz ekranu dotykowego oraz pasujących mocowań i listew. Fabryczny ekran 8,3″ nie wykrywa dotyku. MIBTouch nie aktywuje CarPlay ani Android Auto w aucie, które ich nie ma.
 
-Masz inny soft, kierownicę po prawej, A5 albo Q5? Takie konfiguracje zbieram osobno. Z zakupem części poczekaj na potwierdzenie.
+Masz inny soft, kierownicę po prawej, A5 albo Q5? Takie konfiguracje zbieram osobno.
 
-## Zanim kupisz ekran
-
-[Sprawdź konfigurację i zgłoś auto do pilotażu](https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/#fit). Na stronie znajdziesz szczegóły Founders Edition. Zgłoszenie wysyłasz e-mailem, bez konta GitHub i bez wpłaty. Nie podawaj VIN ani numeru seryjnego.
-
-Instalator jest w testach. Nie udostępniam jeszcze plików do wgrania na radio ani generatora obrazu.
-
-[☕ Postaw mi kawę](https://buycoffee.to/dawid_sz) · Dobrowolne wsparcie testów. Nie rezerwuje miejsca ani dostępu do plików.
+Testy instalatora trwają. W repozytorium znajdziesz prezentację projektu, bez plików do wgrania do MMI.
 
 *Niezależny projekt daszyp. Bez powiązań z Audi, Apple ani Google.*

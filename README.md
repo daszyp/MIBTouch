@@ -2,7 +2,7 @@
 
 # Keep the dial. Touch the map.
 
-**[Visit the project and check your Audi ↗](https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/)**
+**[More about the project ↗](https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/)**
 
 What if Audi had kept the dial when it added the touchscreen?
 
@@ -33,7 +33,7 @@ I spent months building MIBTouch for those few seconds. Now I type the destinati
 
 ## Will it work in my Audi?
 
-**Check before buying a screen.** A model year alone won’t tell you. Here’s the car in the videos.
+A model year alone won’t tell you. Here’s the car in the videos.
 
 | | Tested configuration |
 |:--|:--|
@@ -44,14 +44,8 @@ I spent months building MIBTouch for those few seconds. Now I type the destinati
 
 You keep your existing MMI head unit. You’ll need the touchscreen and matching mounting and trim parts. The original 8.3″ screen can’t detect touch. MIBTouch doesn’t activate CarPlay or Android Auto in a car that lacks them.
 
-Different software, a right-hand-drive car, an A5 or a Q5? I’m tracking those configurations separately. Please wait for confirmation before ordering parts.
+Different software, a right-hand-drive car, an A5 or a Q5? I’m tracking those configurations separately.
 
-## Before you buy a screen
-
-[Check your setup and register interest](https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/#fit). See the project page for Founders Edition details. You can email me without a GitHub account or payment. Leave out your VIN and serial numbers.
-
-The installer is in testing. No installation files or image builder are available for download yet.
-
-[☕ Buy me a coffee](https://buycoffee.to/dawid_sz) · Optional support for testing. It doesn’t reserve a place or unlock files.
+Installer testing is underway. This repository is a project showcase with no files to install on your MMI.
 
 *Independent project by daszyp. Not affiliated with Audi, Apple or Google.*
