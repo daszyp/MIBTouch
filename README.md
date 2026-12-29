@@ -51,7 +51,7 @@ You keep your existing MMI head unit. You’ll need the touchscreen and matching
 
 **Required software: `MHI2Q_ER_AUG22_P5092` (MU 1329).** Only this exact firmware and MU are supported at present. Other versions may be supported in the future. The initial round focuses on the left-hand-drive pre-facelift A4 B9. A5, Q5 and right-hand-drive cars are not confirmed for this round.
 
-For this setup, look for a genuine Alpine **8W1 919 620** (my own unit has no suffix, H42 / SW 0130). Check before buying any A or D suffix; D is different, unverified hardware. Avoid Innolux, 80A and 8W2 screens for this round. Bracket: `8W1 857 735`; matte trim: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
+For this setup, look for a genuine ALPINE **8W1 919 620** or **8W1 919 620 A** (check for the ALPINE logo on the rear label). Both versions work with MIBTouch. Other revisions have not been tested yet. Avoid Innolux, 80A and 8W0/8W2 screens for this round. Bracket: `8W1 857 735`; matte trim: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
 
 Before buying parts, send the MMI Version information photo and describe existing CarPlay / Android Auto modifications and versions, including wired or wireless operation. The [compatibility form](https://daszyp.github.io/MIBTouch/#fit) checks the required firmware and prepares an email. Full compatibility is checked personally.
 
