@@ -15,3 +15,4 @@
 .range input:focus-visible{outline:2px solid var(--r);outline-offset:4px}
 @media(max-width:480px){.brand i{width:26px}.brand{gap:6px}}
 .stage{grid-template-columns:minmax(0,1fr)}
+.parts ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.parts li{border:1px solid var(--line);border-radius:8px;padding:12px;font:15px monospace;user-select:all}@media(max-width:600px){.range input,#lang,#pause{min-height:44px}.range{gap:12px}.parts li{width:100%}}
