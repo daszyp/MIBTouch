@@ -1,14 +1,12 @@
-**MIBTouch by daszyp**　 ·　 Audi A4 B9　 ·　 [Polski](README.pl.md)
+**[See MIBTouch in action ↗](https://daszyp.github.io/MIBTouch/)**　 ·　 [Polski](README.pl.md)
 
 # Keep the dial. Touch the map.
-
-**[More about the project ↗](https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/)**
 
 What if Audi had kept the dial when it added the touchscreen?
 
 MIBTouch brings the **genuine Audi 10.1″ facelift touchscreen** to the pre-facelift A4 B9. Use touch in **Apple CarPlay and Android Auto**. Keep your original MMI, buttons and rotary dial.
 
-[Check your Audi](#will-it-work-in-my-audi)　 ·　 [See both systems in action](#behind-the-wheel)
+[Check your Audi](https://daszyp.github.io/MIBTouch/#fit)　 ·　 [See both systems in action](#behind-the-wheel)
 
 ![Two fingers zooming out on a CarPlay map in a pre-facelift Audi A4 B9](media/map.webp)
 
@@ -47,5 +45,7 @@ You keep your existing MMI head unit. You’ll need the touchscreen and matching
 Different software, a right-hand-drive car, an A5 or a Q5? I’m tracking those configurations separately.
 
 Installer testing is underway. This repository is a project showcase with no files to install on your MMI.
+
+**[Ask about your Audi ↗](https://daszyp.github.io/MIBTouch/#fit)** · Private message. No GitHub account required.
 
 *Independent project by daszyp. Not affiliated with Audi, Apple or Google.*

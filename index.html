@@ -1,11 +1,24 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MIBTouch by daszyp | Audi A4 B9 touchscreen retrofit for CarPlay and Android Auto</title>
 <meta name="description" content="Keep the dial. Touch the map. See the genuine Audi 10.1″ touchscreen working with MHI2Q in a pre-facelift A4 B9 and check your setup.">
 <meta name="theme-color" content="#090909">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./favicon.svg">
+<link rel="canonical" href="https://daszyp.github.io/MIBTouch/">
+<meta property="og:title" content="MIBTouch by daszyp | Keep the dial. Touch the map.">
+<meta property="og:description" content="Watch CarPlay and Android Auto on a genuine Audi 10.1″ touchscreen in a 2017 A4 allroad. The original MMI dial stays.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://daszyp.github.io/MIBTouch/">
+<meta property="og:image" content="https://daszyp.github.io/MIBTouch/media/carplay-drive.jpg">
+<meta property="og:image:width" content="960"><meta property="og:image:height" content="540">
+<meta property="og:image:alt" content="CarPlay on the Audi A4 allroad touchscreen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://daszyp.github.io/MIBTouch/media/carplay-drive.jpg">
+</head>
 <body>
 <header><nav><a class="brand" href="#top"><i></i>MIBTouch <small>by daszyp</small></a><a href="#demo" data-pl="W akcji">In action</a><a href="#screen" data-pl="Ekran">Display</a><a href="#faq">FAQ</a><button id="lang">Polski</button><a class="mini" href="#fit" data-pl="Zgodność">Compatibility</a></nav></header>
 <main id="top">
@@ -13,24 +26,39 @@
 <div><label class="tag">Audi A4 B9 &nbsp; / &nbsp; MMI Navigation plus</label>
 <h1>Keep the dial.<br><em>Touch the map.</em></h1>
 <p data-pl="Oryginalny ekran 10,1″ z poliftu w Twoim przedliftowym Audi. CarPlay i Android Auto pod palcami. Pokrętło do menu MMI zostaje tam, gdzie je lubisz.">The genuine 10.1″ facelift display in your pre-facelift Audi. Touch CarPlay and Android Auto. Keep the dial for the Audi menus you know by heart.</p>
-<div class="actions"><a class="cta" href="#fit" data-pl="Testowane Audi ↓">Test car ↓</a><a href="#demo" data-pl="Zobacz w akcji ↓">See it in action ↓</a></div></div>
-<figure><video id="zoom" poster="media/carplay-drive.jpg" muted playsinline loop src="media/carplay-drive.mp4" aria-label="CarPlay · Maps"></video><figcaption><span>01 &nbsp; / &nbsp; Audi A4 allroad · 2017</span><button id="pause" aria-label="Play / Pause">Ⅱ</button></figcaption></figure>
+<div class="actions"><a class="cta" href="#fit" data-pl="Sprawdź swoje Audi ↓">Check your Audi ↓</a><a href="#demo" data-pl="Zobacz w akcji ↓">See it in action ↓</a></div></div>
+<figure><video id="zoom" poster="./media/carplay-drive.jpg" muted playsinline loop src="./media/carplay-drive.mp4" aria-label="CarPlay · Maps"></video><figcaption><span>01 &nbsp; / &nbsp; Audi A4 allroad · 2017</span><button id="pause" aria-label="Play / Pause">Ⅱ</button></figcaption></figure>
 </section>
 <div class="stats"><div><span data-pl="10,1″">10.1″</span><small data-pl="Oryginalny ekran Audi">Genuine Audi display</small></div><div>1540 × 720<small data-pl="Rozdzielczość ekranu">Display resolution</small></div><div>+126%<small data-pl="Pikseli względem 8,3″">Pixels vs. 8.3″</small></div><div>0<small data-pl="Dodatkowych dekoderów obrazu">Extra video converters</small></div></div>
 <section id="demo" class="pair"><div><div class="tag">02 / MIBTouch</div><h2 data-pl="Spróbuj wpisać „Warszawa” pokrętłem.">Try spelling Warsaw with a dial.</h2>
 <p data-pl="Uwielbiam pokrętło w B9. Dopóki nie muszę wpisać adresu. Teraz wybieram cel palcem, a kiedy wracam do Audi drive select, ręka odruchowo trafia na tunel.">I love the dial in my B9. Until I need to type an address. Now I tap in a destination and go right back to the dial for Audi drive select.</p>
 <div class="tabs"><button data-src="carplay" aria-pressed="true">CarPlay</button><button data-src="android-auto" aria-pressed="false">Android Auto</button><button data-src="mmi" aria-pressed="false">Audi MMI</button></div></div>
-<figure><video controls playsinline muted loop id="player" src="media/carplay.mp4" poster="media/carplay.jpg"></video><figcaption id="caption"></figcaption></figure></section>
+<figure><video controls preload="none" playsinline muted loop id="player" src="./media/carplay.mp4" poster="./media/carplay.jpg"></video><figcaption id="caption"></figcaption></figure></section>
 <section id="screen" class="pair"><div><div class="tag" data-pl="03 / Porównanie">03 / Compare</div><h2 data-pl="Więcej miejsca na mapę.">More room for the map.</h2><p data-pl="Przesuń suwak, żeby porównać przekątne. To wizualizacja skali na tym samym ujęciu. Fabryczny ekran 8,3″ nie obsługuje dotyku.">Drag to compare the two diagonals. This size illustration uses the same footage for both. The original 8.3″ display has no touch input.</p></div>
-<div><div class="stage"><video muted playsinline preload="auto" src="media/zoom.mp4#t=1.5" id="sample" poster="media/zoom.jpg"></video></div><div class="range">8.3″ <input type="range" min="83" max="101" value="101" id="size" aria-label="Display size / Rozmiar ekranu"> 10.1″</div></div></section>
-<section id="fit"><div class="tag" data-pl="04 / Sprawdzone w aucie">04 / Tested in-car</div>
+<div><div class="stage"><video muted playsinline preload="none" src="./media/zoom.mp4#t=1.5" id="sample" poster="./media/zoom.jpg"></video></div><div class="range"><span data-pl="8,3″">8.3″</span> <input type="range" min="83" max="101" value="101" id="size" aria-label="Display size / Rozmiar ekranu"> <span data-pl="10,1″">10.1″</span></div></div></section>
+<section id="fit" class="pair"><div><div class="tag" data-pl="04 / Sprawdzone w aucie">04 / Tested in-car</div>
 <h2>Audi A4 allroad B9 · 2017</h2>
 <p data-pl="W aucie z nagrań wymieniłem ekran 8,3″ na oryginalny ekran Alpine 10,1″ (8W1 919 620). Została fabryczna jednostka MMI Navigation plus z Audi smartphone interface.">In the car shown here, I replaced the 8.3″ display with a genuine 10.1″ Alpine screen (8W1 919 620). I kept the original MMI Navigation plus head unit with Audi smartphone interface.</p>
 <p>MHI2Q_ER_AUG22_P5092 · MU 1329 · LHD</p>
 <p data-pl="Testy instalatora trwają. Inne wersje MMI, A5, Q5 i auta z kierownicą po prawej wymagają osobnego sprawdzenia. W tym repo nie ma instalatora.">Installer testing is underway. Other MMI versions, A5, Q5 and right-hand-drive cars need separate verification. This repository contains no installer.</p>
-<a class="mini" style="display:inline-block" href="https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/" data-pl="Więcej o projekcie ↗">More about the project ↗</a></section>
+</div><form id="check" autocomplete="off">
+<h3 data-pl="Sprawdź swoje Audi">Check your Audi</h3>
+<div class="fields">
+<label for="model" data-pl="Model">Model</label><input id="model" required maxlength="45" pattern=".*\S.*" placeholder="A4 allroad B9">
+<label for="year" data-pl="Rocznik">Model year</label><input id="year" required inputmode="numeric" pattern="[12][0-9]{3}" maxlength="4" placeholder="2017">
+<label for="side" data-pl="Kierownica">Steering wheel</label><select required id="side"><option value="">…</option><option value="LHD" data-pl="Po lewej (LHD)">Left (LHD)</option><option value="RHD" data-pl="Po prawej (RHD)">Right (RHD)</option></select>
+<label for="software" data-pl="Wersja MMI">MMI software</label><input id="software" required maxlength="65" pattern=".*\S.*" placeholder="MHI2Q_ER_AUG22_P5092">
+<label for="display" data-pl="Masz już ekran 10,1″?">Have the 10.1″ screen?</label><select required id="display"><option value="">…</option><option value="yes" data-pl="Tak">Yes</option><option value="no" data-pl="Jeszcze nie">Not yet</option></select>
+<label for="channel" data-pl="Gdzie odpisać?">Reply via</label><select id="channel"><option>Email</option><option>Messenger</option><option>WhatsApp</option><option>Telegram</option></select>
+<label for="handle" data-pl="E-mail, numer lub nick">Email, phone or handle</label><input id="handle" type="email" required maxlength="80" pattern=".*\S.*"></div>
+<small data-pl="Wersję znajdziesz w MMI w Ustawieniach → Informacje o wersji. Bez VIN i numerów seryjnych. Formularz przygotuje wiadomość na Twoim urządzeniu. Zgodność sprawdzę osobiście, gdy ją wyślesz.">In MMI, open Settings → Version information. Leave out VINs and serial numbers. This form drafts a message on your device. I’ll check your setup personally once you send it.</small>
+<button class="cta" data-pl="Przygotuj wiadomość →">Prepare message →</button>
+<div id="result" hidden><textarea rows="7" readonly aria-label="Message / Wiadomość"></textarea>
+<small data-pl="Wyślij szkic w aplikacji pocztowej lub skopiuj go i wyślij na">Send the draft in your email app or copy it and send it to</small> daszyp@icloud.com<br>
+<a id="email" class="cta" data-pl="Otwórz pocztę ↗">Open email app ↗</a><button type="button" id="copy" data-pl="Kopiuj">Copy</button><small role="status" id="hint"></small></div>
+</form><noscript>Contact / Kontakt: daszyp@icloud.com</noscript></section>
 <section id="faq"><div class="tag">05 / FAQ</div><h2 data-pl="Ekran i sterowanie">Display and controls</h2>
 <details><summary data-pl="Czy muszę wymienić radio?">Do I need a new head unit?</summary><p data-pl="W sprawdzonym aucie zostaje fabryczne MMI. Potrzebny jest ekran dotykowy z mocowaniem i ramką. Bez przekładki na MIB3, dodatkowego dekodera czy ekranu z Androidem.">The tested car keeps its original MMI. You need the touchscreen, mounting hardware and trim. No MIB3 swap, additional video decoder or aftermarket Android display.</p></details>
 <details><summary data-pl="Czy dotyk działa w menu Audi?">Can I touch the Audi menus?</summary><p data-pl="Menu Audi obsługujesz pokrętłem i przyciskami. Dotyk i gesty dwoma palcami działają w CarPlay i Android Auto. MIBTouch nie aktywuje tych systemów, jeśli ich nie masz.">Audi menus use the dial and buttons. Touch and pinch-to-zoom work in CarPlay and Android Auto. MIBTouch doesn’t activate those systems if they’re missing.</p></details>
 </section></main><footer><a class="brand" href="#top"><i></i>MIBTouch</a><small data-pl="Niezależny projekt daszyp. Bez powiązań z Audi, Apple ani Google.">Independent project by daszyp. Not affiliated with Audi, Apple or Google.</small><a href="https://github.com/daszyp/MIBTouch">GitHub ↗</a></footer>
-<script src="app.js"></script></body></html>
+<script src="./app.js"></script></body></html>

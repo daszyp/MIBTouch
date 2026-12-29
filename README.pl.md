@@ -1,12 +1,10 @@
-**MIBTouch by daszyp**　 ·　 Audi A4 B9　 ·　 [English](README.md)
+**[Zobacz MIBTouch w akcji ↗](https://daszyp.github.io/MIBTouch/?lang=pl)**　 ·　 [English](README.md)
 
 # Keep the dial. Touch the map.
 
-**[Więcej o projekcie ↗](https://mibtouch-by-daszyp.kindavocet1024.chatgpt.site/)**
-
 Z poliftu wziąłem to, czego brakowało mi w moim Audi A4 B9. **Oryginalny ekran 10,1″ z dotykiem w Apple CarPlay i Android Auto.** Zostawiłem to, co lubię najbardziej. Pokrętło, przyciski i fabryczne MMI.
 
-[Sprawdź, czy pasuje do Twojego Audi](#czy-to-zadziała-u-mnie)　 ·　 [Zobacz oba systemy](#za-kierownicą)
+[Sprawdź, czy pasuje do Twojego Audi](https://daszyp.github.io/MIBTouch/?lang=pl#fit)　 ·　 [Zobacz oba systemy](#za-kierownicą)
 
 ![Powiększanie i przesuwanie mapy w CarPlay w Audi A4 B9](media/map.webp)
 
@@ -43,5 +41,7 @@ Zostawiasz swoją jednostkę MMI. Potrzebujesz ekranu dotykowego oraz pasującyc
 Masz inny soft, kierownicę po prawej, A5 albo Q5? Takie konfiguracje zbieram osobno.
 
 Testy instalatora trwają. W repozytorium znajdziesz prezentację projektu, bez plików do wgrania do MMI.
+
+**[Zapytaj o swoje Audi ↗](https://daszyp.github.io/MIBTouch/?lang=pl#fit)** · Bez konta GitHub. Wiadomość wysyłasz prywatnie.
 
 *Niezależny projekt daszyp. Bez powiązań z Audi, Apple ani Google.*
