@@ -8,6 +8,8 @@ Z poliftu wziąłem to, czego brakowało mi w moim Audi A4 B9. **Oryginalny ekra
 
 [Sprawdź, czy pasuje do Twojego Audi](https://daszyp.github.io/MIBTouch/?lang=pl#fit)　 ·　 [Zobacz oba systemy](#za-kierownicą)
 
+> W aucie z filmów mam dodatek LuKi do CarPlay. Na jednostce z fabrycznym CarPlay bez tego dodatku nie potwierdziłem jeszcze działania dotyku.
+
 ![Powiększanie i przesuwanie mapy w CarPlay w Audi A4 B9](media/map.webp)
 
 *Audi A4 allroad, 2017. Tak działa mapa w moim aucie.*
@@ -36,6 +38,7 @@ Sam rocznik nie wystarczy. Tak wygląda konfiguracja auta z nagrań.
 | Auto | Audi A4 allroad B9, 2017, kierownica po lewej |
 | Fabryczne wyposażenie | Ekran 8,3″, MMI Navigation plus, Audi smartphone interface |
 | Wersja MMI | `MHI2Q_ER_AUG22_P5092` · MU 1329 |
+| CarPlay | LuKa |
 | Nowy ekran | OEM Audi 10,1″ |
 
 Zostawiasz swoją jednostkę MMI. Potrzebujesz ekranu dotykowego oraz pasujących mocowań i listew. Fabryczny ekran 8,3″ nie wykrywa dotyku. MIBTouch nie aktywuje CarPlay ani Android Auto w aucie, które ich nie ma.
@@ -45,5 +48,15 @@ Masz inny soft, kierownicę po prawej, A5 albo Q5? Takie konfiguracje zbieram os
 Testy instalatora trwają. W repozytorium znajdziesz prezentację projektu, bez plików do wgrania do MMI.
 
 **[Zapytaj o swoje Audi ↗](https://daszyp.github.io/MIBTouch/?lang=pl#fit)** · Bez konta GitHub. Wiadomość wysyłasz prywatnie.
+
+## FAQ
+
+**Z jakim ryzykiem wiąże się przeróbka?**
+
+Żeby uruchomić dotyk, trzeba zmienić oprogramowanie jednostki MMI. Jeśli zapis się nie powiedzie albo zostanie przerwany, radio może przestać działać i wymagać naprawy w serwisie. Sam formularz przygotowuje tylko wiadomość i nie łączy się z autem.
+
+## Podziękowania
+
+Dzięki za pomoc przy MIBTouch! LuKa za dodatek do CarPlay, Hightower za sposób wymiany ekranu, a Illia za pomysł z kartą SD i testy na ławce.
 
 *Niezależny projekt daszyp. Bez powiązań z Audi, Apple ani Google.*
