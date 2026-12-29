@@ -1,7 +1,5 @@
 const $=q=>document.querySelector(q),all=q=>document.querySelectorAll(q)
-let locale=navigator.language||'en'
-try{locale=localStorage.getItem('mt-lang')||locale}catch{}
-let pl=locale.startsWith('pl'), clip='carplay'
+let pl=false, clip='carplay'
 const t=(en,pol)=>pl?pol:en, hero=$('#zoom'), player=$('#player'), reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
 function caption(){
  $('#caption').textContent=({'carplay':t('CarPlay · Type a destination','CarPlay · Wpisywanie celu'),'android-auto':t('Android Auto · Spotify controls','Android Auto · Sterowanie Spotify'),mmi:t('Audi MMI · Rotary dial','Audi MMI · Pokrętło')})[clip]
@@ -9,12 +7,12 @@ function caption(){
 function translate(){
  document.documentElement.lang=pl?'pl':'en'
  all('[data-pl]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=t(e.dataset.en,e.dataset.pl)})
- $('#lang').textContent=pl?'EN':'PL'
+ $('#lang').textContent=pl?'English':'Polski'
  $('#result').hidden=true
  caption()
 }
 translate()
-$('#lang').onclick=()=>{pl=!pl;translate();try{localStorage.setItem('mt-lang',document.documentElement.lang)}catch{}}
+$('#lang').onclick=()=>{pl=!pl;translate()}
 function play(v){v.play().catch(()=>{if(v===hero)$('#pause').textContent='▶'})}
 hero.onplay=()=>$('#pause').textContent='Ⅱ'
 hero.onpause=()=>$('#pause').textContent='▶'
