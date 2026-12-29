@@ -8,10 +8,16 @@ function translate(){
  document.documentElement.lang=pl?'pl':'en'
  all('[data-pl]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=t(e.dataset.en,e.dataset.pl)})
  $('#lang').textContent=pl?'English':'Polski'
+ $('#lang').lang=pl?'en':'pl'
+ $('#form-lang').textContent=pl?'Switch to English':'Przejdź na polski'
+ $('#form-lang').lang=pl?'en':'pl'
  caption()
 }
 translate()
-$('#lang').onclick=()=>{pl=!pl;translate();$('#result').hidden=true}
+function switchLanguage(){
+ pl=!pl;translate();if(!$('#result').hidden)prepareDraft(false)
+}
+$('#lang').onclick=$('#form-lang').onclick=switchLanguage
 function play(v){v.play().catch(()=>{if(v===hero)$('#pause').textContent='▶'})}
 hero.onplay=()=>$('#pause').textContent='Ⅱ'
 hero.onpause=()=>$('#pause').textContent='▶'
@@ -29,15 +35,14 @@ if(!reduced&&'IntersectionObserver' in window){
 
 const form=$('#check'),result=$('#result'),draft=$('textarea')
 form.oninput=()=>{result.hidden=true}
-form.onsubmit=e=>{
- e.preventDefault()
+function prepareDraft(focus){
  draft.value=[t('Hi Dawid, can you check my Audi?','Cześć Dawid, sprawdzisz moje Audi?'),...Array.from(form.querySelectorAll('input,select'),el=>el.labels[0].textContent+': '+(el.selectedOptions?el.selectedOptions[0].textContent:el.value.trim()))].join('\n')
  $('#email').href='mailto:daszyp@icloud.com?subject=MIBTouch%20%7C%20Audi&body='+encodeURIComponent(draft.value)
  $('#hint').textContent=''
  result.hidden=false
- draft.focus({preventScroll:true})
- result.scrollIntoView({block:'nearest'})
+ if(focus){draft.focus({preventScroll:true});result.scrollIntoView({block:'nearest'})}
 }
+form.onsubmit=e=>{e.preventDefault();prepareDraft(true)}
 $('#copy').onclick=async()=>{
  try{await navigator.clipboard.writeText(draft.value);$('#hint').textContent=t('Copied.','Skopiowano.')}
  catch{draft.select();$('#hint').textContent=t('Copy the selected text.','Skopiuj zaznaczony tekst.')}
