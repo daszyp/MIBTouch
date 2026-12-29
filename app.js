@@ -29,7 +29,6 @@ if(!reduced&&'IntersectionObserver' in window){
 
 const form=$('#check'),result=$('#result'),draft=$('textarea')
 form.oninput=()=>{result.hidden=true}
-$('#channel').onchange=()=>{$('#handle').type=$('#channel').value==='Email'?'email':'text';$('#handle').value='';result.hidden=true}
 form.onsubmit=e=>{
  e.preventDefault()
  draft.value=[t('Hi Dawid, can you check my Audi?','Cześć Dawid, sprawdzisz moje Audi?'),...Array.from(form.querySelectorAll('input,select'),el=>el.labels[0].textContent+': '+(el.selectedOptions?el.selectedOptions[0].textContent:el.value.trim()))].join('\n')
