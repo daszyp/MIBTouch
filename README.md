@@ -70,3 +70,5 @@ Enabling touch requires changing the software on the MMI head unit. If the softw
 Thanks to LuKa for the CarPlay add-on, Hightower for the display retrofit work and Illia for the SD card idea and bench testing.
 
 *Independent project by daszyp. Not affiliated with Audi, Apple or Google.*
+
+© 2026 daszyp. All rights reserved.

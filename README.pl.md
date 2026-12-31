@@ -66,3 +66,5 @@ Testy instalatora trwają. W repozytorium znajdziesz prezentację projektu, bez 
 Dzięki za pomoc przy MIBTouch! LuKa za dodatek do CarPlay, Hightower za sposób wymiany ekranu, a Illia za pomysł z kartą SD i testy na ławce.
 
 *Niezależny projekt daszyp. Bez powiązań z Audi, Apple ani Google.*
+
+© 2026 daszyp. Wszelkie prawa zastrzeżone.
