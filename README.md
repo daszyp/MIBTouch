@@ -59,7 +59,7 @@ The ALPINE 80A 919 620 display works with MIBTouch on the test bench. I don’t 
 
 ### Parts for a left-hand-drive A4 B9
 
-For the A4, look for a genuine ALPINE **8W1 919 620** or **8W1 919 620 A** (check for the ALPINE logo on the rear label). Both versions work with MIBTouch. Other revisions (including 8W1 919 620 E), Innolux, 80A and 8W0/8W2 displays are outside the supported A4 setup. Bracket: `8W1 857 735`, plus 2 new M5×20 bolts to fit it; matte trim: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
+For the A4, look for a genuine ALPINE **8W1 919 620** or **8W1 919 620 A** (check for the ALPINE logo on the rear label). Both versions work with MIBTouch. Other revisions (including 8W1 919 620 E), Innolux, 80A and 8W0/8W2 displays are outside the supported A4 setup. Bracket: `8W1 857 735`, plus 2 new M5×20 bolts (preferably genuine Audi `N 108 280 01`); matte trim: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
 
 ### How do I check compatibility?
 
