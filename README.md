@@ -49,9 +49,21 @@ A model year alone won’t tell you. Here’s the car in the videos.
 
 You keep your existing MMI head unit. You’ll need the touchscreen and matching mounting and trim parts. The original 8.3″ screen can’t detect touch. MIBTouch doesn’t activate CarPlay or Android Auto in a car that lacks them.
 
-**Required software: `MHI2Q_ER_AUG22_P5092` (MU 1329).** Only this exact firmware and MU are supported at present. Other versions may be supported in the future. The initial round focuses on the left-hand-drive pre-facelift A4 B9. A5, Q5 and right-hand-drive cars are not confirmed for this round.
+**Required software: `MHI2Q_ER_AUG22_P5092` (MU 1329).** Only this exact firmware and MU are supported at present. Other versions may be supported in the future. The initial round focuses on the left-hand-drive pre-facelift A4 B9. A5 and right-hand-drive cars are not confirmed for this round.
 
-For this setup, look for a genuine ALPINE **8W1 919 620** or **8W1 919 620 A** (check for the ALPINE logo on the rear label). Both versions work with MIBTouch. Other revisions have not been tested yet. Avoid Innolux, 80A and 8W0/8W2 screens for this round. Bracket: `8W1 857 735`, plus 2 new M5×20 bolts to fit it; matte trim: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
+### Do you have an Audi Q5 FY?
+
+**[Email me about your Q5 ↗](mailto:daszyp@icloud.com?subject=MIBTouch%20%7C%20Audi%20Q5)**
+
+Email me before buying parts. I check each Q5 individually. Include the model year, a photo of the MMI version screen and a photo of the dashboard showing the vents. If you already have a display, include a photo of its rear label.
+
+We tested the Q5 ALPINE 80A 919 620 (H41/0160) on a bench. MIBTouch also supports the ALPINE 8W1 919 620 from the A4. I review this option individually for the Q5 because its physical fit in the dashboard is still unconfirmed. The bracket and trim listed below are for the A4 only.
+
+### Parts for a left-hand-drive A4 B9
+
+For the A4, look for a genuine ALPINE **8W1 919 620** or **8W1 919 620 A** (check for the ALPINE logo on the rear label). Both versions work with MIBTouch. Other revisions (including 8W1 919 620 E), Innolux, 80A and 8W0/8W2 displays are outside the supported A4 setup. Bracket: `8W1 857 735`, plus 2 new M5×20 bolts to fit it; matte trim: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
+
+### How do I check compatibility?
 
 Before buying parts, send the MMI Version information photo and describe existing CarPlay / Android Auto modifications and versions, including wired or wireless operation. The [compatibility form](https://daszyp.github.io/MIBTouch/#fit) checks the required firmware and prepares an email. Full compatibility is checked personally.
 
