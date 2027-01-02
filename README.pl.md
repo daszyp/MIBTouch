@@ -45,9 +45,21 @@ Sam rocznik nie wystarczy. Tak wygląda konfiguracja auta z nagrań.
 
 Zostawiasz swoją jednostkę MMI. Potrzebujesz ekranu dotykowego oraz pasujących mocowań i listew. Fabryczny ekran 8,3″ nie wykrywa dotyku. MIBTouch nie aktywuje CarPlay ani Android Auto w aucie, które ich nie ma.
 
-**Wymagany soft: `MHI2Q_ER_AUG22_P5092` (MU 1329).** Na razie obsługiwana jest wyłącznie ta wersja oprogramowania i MU. Być może w przyszłości pojawi się wsparcie innych wersji. Pierwsza tura skupia się na przedliftowym A4 B9 z kierownicą po lewej. A5, Q5 i auta z kierownicą po prawej nie są potwierdzone w tej turze.
+**Wymagany soft: `MHI2Q_ER_AUG22_P5092` (MU 1329).** Na razie obsługiwana jest wyłącznie ta wersja oprogramowania i MU. Być może w przyszłości pojawi się wsparcie innych wersji. Pierwsza tura skupia się na przedliftowym A4 B9 z kierownicą po lewej. A5 i auta z kierownicą po prawej nie są potwierdzone w tej turze.
 
-Do tej konfiguracji szukaj oryginalnego ekranu ALPINE **8W1 919 620** lub **8W1 919 620 A** (logo ALPINE na naklejce z tyłu). Obie wersje działają z MIBTouch. Pozostałe rewizje nie były jeszcze testowane. Na razie odpuść Innolux, 80A oraz 8W0/8W2. Mocowanie: `8W1 857 735` i 2 nowe śruby M5×20 do montażu; listwy mat: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
+### Masz Audi Q5 FY?
+
+**[Napisz w sprawie Q5 ↗](mailto:daszyp@icloud.com?subject=MIBTouch%20%7C%20Audi%20Q5)**
+
+Przed zakupem części napisz do mnie. Każde Q5 sprawdzam indywidualnie. Podeślij rocznik, zdjęcie wersji MMI i zdjęcie deski z nawiewami. Jeśli masz już ekran, dołącz zdjęcie naklejki z tyłu.
+
+Na stanowisku testowym działał ALPINE 80A 919 620 (H41/0160) z Q5. MIBTouch obsługuje też ALPINE 8W1 919 620 z A4. W Q5 sprawdzam ten wariant indywidualnie, bo nie potwierdziłem jeszcze, czy pasuje do deski. Wspornik i listwy z poniższej listy dotyczą wyłącznie A4.
+
+### Części do A4 B9 z kierownicą po lewej
+
+Do A4 szukaj oryginalnego ekranu ALPINE **8W1 919 620** lub **8W1 919 620 A** (logo ALPINE na naklejce z tyłu). Obie wersje działają z MIBTouch. Do A4 nie polecam innych rewizji (w tym 8W1 919 620 E), Innolux, 80A ani 8W0/8W2. Mocowanie: `8W1 857 735` i 2 nowe śruby M5×20 do montażu; listwy mat: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
+
+### Jak sprawdzić zgodność?
 
 Przed zakupem części podeślij zdjęcie informacji o wersji MMI. Napisz, jakie masz mody CarPlay / Android Auto, w jakiej wersji i czy działają po kablu lub bezprzewodowo. [Formularz zgodności](https://daszyp.github.io/MIBTouch/?lang=pl#fit) sprawdza wymaganą wersję oprogramowania i przygotowuje e-mail. Pełną zgodność sprawdzam osobiście.
 
