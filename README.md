@@ -53,11 +53,9 @@ You keep your existing MMI head unit. You’ll need the touchscreen and matching
 
 ### Do you have an Audi Q5 FY?
 
+The ALPINE 80A 919 620 display works with MIBTouch on the test bench. I don’t own a Q5, so I haven’t checked how the facelift display fits the pre-facelift dashboard or whether the trim needs replacing. If you have a Q5, email me before buying parts.
+
 **[Email me about your Q5 ↗](mailto:daszyp@icloud.com?subject=MIBTouch%20%7C%20Audi%20Q5)**
-
-Email me before buying parts. I check each Q5 individually. Include the model year, a photo of the MMI version screen and a photo of the dashboard showing the vents. If you already have a display, include a photo of its rear label.
-
-We tested the Q5 ALPINE 80A 919 620 (H41/0160) on a bench. MIBTouch also supports the ALPINE 8W1 919 620 from the A4. I review this option individually for the Q5 because its physical fit in the dashboard is still unconfirmed. The bracket and trim listed below are for the A4 only.
 
 ### Parts for a left-hand-drive A4 B9
 
