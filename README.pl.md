@@ -55,7 +55,7 @@ Ekran ALPINE 80A 919 620 działa z MIBTouch na stanowisku testowym. Sam nie mam 
 
 ### Części do A4 B9 z kierownicą po lewej
 
-Do A4 szukaj oryginalnego ekranu ALPINE **8W1 919 620** lub **8W1 919 620 A** (logo ALPINE na naklejce z tyłu). Obie wersje działają z MIBTouch. Do A4 nie polecam innych rewizji (w tym 8W1 919 620 E), Innolux, 80A ani 8W0/8W2. Mocowanie: `8W1 857 735` i 2 nowe śruby M5×20 do montażu; listwy mat: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
+Do A4 szukaj oryginalnego ekranu ALPINE **8W1 919 620** lub **8W1 919 620 A** (logo ALPINE na naklejce z tyłu). Obie wersje działają z MIBTouch. Do A4 nie polecam innych rewizji (w tym 8W1 919 620 E), Innolux, 80A ani 8W0/8W2. Mocowanie: `8W1 857 735` i 2 nowe śruby M5×20 (najlepiej oryginalne Audi `N 108 280 01`); listwy mat: `8W1 857 966 6PS`, `8W1 857 967 6PS`, `8W1 857 968 6PS`.
 
 ### Jak sprawdzić zgodność?
 
