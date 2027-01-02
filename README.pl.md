@@ -49,11 +49,9 @@ Zostawiasz swoją jednostkę MMI. Potrzebujesz ekranu dotykowego oraz pasującyc
 
 ### Masz Audi Q5 FY?
 
+Ekran ALPINE 80A 919 620 działa z MIBTouch na stanowisku testowym. Sam nie mam Q5, więc jeszcze nie sprawdziłem, jak zamontować poliftowy ekran w przedliftowej desce i czy trzeba wymienić listwy. Jeśli masz Q5, napisz do mnie przed zakupem części.
+
 **[Napisz w sprawie Q5 ↗](mailto:daszyp@icloud.com?subject=MIBTouch%20%7C%20Audi%20Q5)**
-
-Przed zakupem części napisz do mnie. Każde Q5 sprawdzam indywidualnie. Podeślij rocznik, zdjęcie wersji MMI i zdjęcie deski z nawiewami. Jeśli masz już ekran, dołącz zdjęcie naklejki z tyłu.
-
-Na stanowisku testowym działał ALPINE 80A 919 620 (H41/0160) z Q5. MIBTouch obsługuje też ALPINE 8W1 919 620 z A4. W Q5 sprawdzam ten wariant indywidualnie, bo nie potwierdziłem jeszcze, czy pasuje do deski. Wspornik i listwy z poniższej listy dotyczą wyłącznie A4.
 
 ### Części do A4 B9 z kierownicą po lewej
 
